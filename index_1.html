@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GlowUp AI Stylist</title>
+<meta name="description" content="GlowUp AI Stylist finds your color season from a selfie and rates clothes, makeup and outfits against it.">
+<style>
+:root{--bg:#FAF7F2;--ink:#1C1917;--muted:#57504A;--accent:#B4553B;--card:#FFFFFF;--line:rgba(28,25,23,.12)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:32px 22px 64px}
+header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.brand{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:600;font-size:24px;color:var(--accent);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:18px;font-size:15px}
+a{color:var(--accent)}
+nav a{color:var(--ink);text-decoration:none}
+nav a:hover,nav a[aria-current="page"]{color:var(--accent);text-decoration:underline}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:38px;line-height:1.15;margin:40px 0 12px}
+h2{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:23px;margin:36px 0 8px}
+p,li{color:var(--ink)}
+.lead{font-size:19px;color:var(--muted)}
+.updated{font-size:15px;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:18px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:24px 0}
+.grid .card{margin:0}
+.card h3{margin:0 0 6px;font-size:17px}
+.card p{margin:0;font-size:15px;color:var(--muted)}
+.mosaic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:104px;gap:10px;margin:28px 0 8px;
+grid-template-areas:"lip lip tex gold" "lip lip tex gold" "pal pal tex gold" "teal ber ber red" "teal ber ber red" "teal ber ber red"}
+.mosaic img,.trio img,.faces img{display:block;width:100%;height:100%;object-fit:cover;border-radius:16px}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:20px 0}
+.trio img{height:270px}
+.faces{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0 6px}
+.faces img{aspect-ratio:1/1;height:auto}
+.caption{font-size:14px;color:var(--muted);margin:6px 0 0}
+@media (max-width:560px){
+.mosaic{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:120px;
+grid-template-areas:"lip lip" "lip lip" "tex gold" "tex gold" "pal pal" "ber ber" "ber ber" "teal red" "teal red"}
+.trio img{height:170px}
+h1{font-size:31px}
+}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="brand" href="index.html">GlowUp AI Stylist</a>
+  <nav aria-label="Site">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="index.html#support">Support</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Use</a>
+  </nav>
+</header>
+<main>
+
+<h1>Stop guessing what looks good on you.</h1>
+<p class="lead">GlowUp AI Stylist finds your color season from a selfie, then checks clothes, makeup and outfits against your palette before you buy or get dressed.</p>
+
+<div class="mosaic">
+  <img style="grid-area:lip" src="photo-lipsticks.jpg" alt="A row of lipsticks in red, coral, pink and plum">
+  <img style="grid-area:tex" src="photo-makeup-textures.jpg" alt="Shimmer eyeshadow pans in rose, teal, olive and bronze on swatches of powder">
+  <img style="grid-area:gold;object-position:50% 20%" src="photo-gold-blazer.jpg" alt="Woman in a gold metallic blazer against a pink wall">
+  <img style="grid-area:pal" src="photo-eyeshadow-palette.jpg" alt="Eyeshadow palette with sixteen bright shades">
+  <img style="grid-area:teal;object-position:50% 22%" src="photo-teal-feather.jpg" alt="Woman in a teal feather and sequin evening dress">
+  <img style="grid-area:ber;object-position:50% 30%" src="photo-red-beret.jpg" alt="Woman in a red beret applying bright red lip color">
+  <img style="grid-area:red;object-position:50% 25%" src="photo-red-dress.jpg" alt="Woman in a red satin dress with pearls and black gloves">
+</div>
+
+<div class="grid">
+  <div class="card"><h3>Your color season</h3><p>A selfie analysis gives you your season, undertone, contrast level and most flattering shades.</p></div>
+  <div class="card"><h3>In-store item match</h3><p>Photograph a piece of clothing or makeup and see how well it suits your colors.</p></div>
+  <div class="card"><h3>Daily outfit rater</h3><p>Get a score for today's outfit with quick styling fixes.</p></div>
+</div>
+
+<h2>Made for your natural coloring</h2>
+<p>Your season comes from your own skin undertone, eyes and hair, read from a bare-faced selfie in daylight.</p>
+<div class="faces">
+  <img src="photo-portrait-1.jpg" alt="Front-facing portrait of a man with dark hair against a tan background">
+  <img src="photo-portrait-2.jpg" alt="Front-facing portrait of a woman with short blonde hair against a white background">
+</div>
+<p class="caption">Example selfies: front-facing, even light, no filters.</p>
+
+<h2>From everyday to evening</h2>
+<p>Check an outfit before you leave, or a dress before you buy it.</p>
+<div class="trio">
+  <img style="object-position:50% 20%" src="photo-sequin-green.jpg" alt="Woman in a teal sequin wrap dress">
+  <img style="object-position:60% 30%" src="photo-beige-dress.jpg" alt="Woman with long wavy hair in a beige embellished dress">
+  <img style="object-position:50% 20%" src="photo-crystal-dress.jpg" alt="Woman in a crystal-embellished evening dress">
+</div>
+
+<h2 id="support">Support</h2>
+<p>Questions, problems or feedback? Email <a href="mailto:lnh.creativestudio@gmail.com">lnh.creativestudio@gmail.com</a> and we'll reply as soon as we can.</p>
+
+<div class="card">
+  <h3>Managing your subscription</h3>
+  <p>Subscriptions are billed by Apple. To change or cancel, open the Settings app on your iPhone, tap your name, then Subscriptions. You can also use Manage Subscription inside the app under History &amp; Settings.</p>
+</div>
+<div class="card">
+  <h3>Restoring a purchase</h3>
+  <p>If you reinstall the app or change phones, open History &amp; Settings in the app and tap Restore Purchases while signed in with the same Apple Account.</p>
+</div>
+<div class="card">
+  <h3>Getting a good scan</h3>
+  <p>Use natural daylight, face a window, and avoid beauty filters. For makeup, photograph the open product or a swatch, one product per photo.</p>
+</div>
+
+<p><a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Use</a></p>
+
+</main>
+<footer>
+  <p>&copy; 2026 LNH. GlowUp AI Stylist is not affiliated with Apple Inc.</p>
+</footer>
+</div>
+</body>
+</html>
